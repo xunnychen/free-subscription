@@ -1,0 +1,268 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  fallback:
+  - 1.1.1.1
+  - 8.8.8.8
+proxies:
+- cipher: aes-256-gcm
+  name: JP-01
+  password: '123456'
+  port: 5555
+  server: 8.216.6.19
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-02
+  password: '123456'
+  port: 5555
+  server: 8.211.174.60
+  type: ss
+- name: HK-01
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: www.pubgmobile.com
+- name: SG-01
+  type: vmess
+  server: 91.124.168.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: JP-03
+  type: vmess
+  server: 82.47.148.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: HK-02
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 156.245.232.239
+- name: SG-02
+  type: vmess
+  server: 178.83.114.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: HK-03
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+- name: SG-03
+  type: vless
+  server: 213.35.126.38
+  port: 443
+  udp: true
+  uuid: 9744a73b-359d-4524-818d-0935f015692c
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 213.35.126.38
+- name: SG-04
+  type: vmess
+  server: 91.124.168.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: JP-04
+  password: '123456'
+  port: 5555
+  server: 8.216.14.14
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-05
+  password: '123456'
+  port: 5555
+  server: 8.216.17.52
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-06
+  password: '123456'
+  port: 5555
+  server: 8.216.6.223
+  type: ss
+- name: SG-05
+  type: vmess
+  server: 91.124.168.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: SG-06
+  type: vless
+  server: 217.142.185.237
+  port: 2053
+  udp: true
+  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 217.142.185.237
+- cipher: aes-256-gcm
+  name: JP-07
+  password: '123456'
+  port: 5555
+  server: 8.216.16.102
+  type: ss
+- name: SG-07
+  type: ss
+  server: 158.173.142.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: JP-08
+  password: '123456'
+  port: 5555
+  server: 8.216.15.30
+  type: ss
+- name: WARP-1
+  type: wireguard
+  server: 162.159.192.254
+  port: 2408
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8e03:cd67:e978:efda:a369
+  private-key: 8HU+t26r9tzXEKsdlXBAfyrCe/ohhfdD1TAKoMuYak0=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+- name: WARP-2
+  type: wireguard
+  server: 162.159.192.1
+  port: 2408
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8e03:cd67:e978:efda:a369
+  private-key: 8HU+t26r9tzXEKsdlXBAfyrCe/ohhfdD1TAKoMuYak0=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+- name: WARP-3
+  type: wireguard
+  server: 162.159.195.2
+  port: 2408
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8e03:cd67:e978:efda:a369
+  private-key: 8HU+t26r9tzXEKsdlXBAfyrCe/ohhfdD1TAKoMuYak0=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+proxy-groups:
+- name: 节点选择
+  type: select
+  proxies:
+  - 自动优选
+  - WARP优选
+  - DIRECT
+- name: 自动优选
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - JP-01
+  - JP-02
+  - HK-01
+  - SG-01
+  - JP-03
+  - HK-02
+  - SG-02
+  - HK-03
+  - SG-03
+  - SG-04
+  - JP-04
+  - JP-05
+  - JP-06
+  - SG-05
+  - SG-06
+  - JP-07
+  - SG-07
+  - JP-08
+- name: 日本节点
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - JP-01
+  - JP-02
+  - JP-03
+  - JP-04
+  - JP-05
+  - JP-06
+  - JP-07
+  - JP-08
+- name: WARP优选
+  type: fallback
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - WARP-1
+  - WARP-2
+  - WARP-3
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,节点选择
